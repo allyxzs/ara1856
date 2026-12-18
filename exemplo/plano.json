@@ -1,0 +1,27 @@
+{
+  "trip_hours": 6.5,
+  "temp_c": 24,
+  "international": 1,
+  "items": [
+    {
+      "name": "Milo",
+      "species": "dog",
+      "weight_kg": 6.2,
+      "carrier_l_cm": 52,
+      "carrier_w_cm": 34,
+      "carrier_h_cm": 24,
+      "vaccinated": true,
+      "microchip": true
+    },
+    {
+      "name": "Luna",
+      "species": "cat",
+      "weight_kg": 4.1,
+      "carrier_l_cm": 45,
+      "carrier_w_cm": 30,
+      "carrier_h_cm": 22,
+      "vaccinated": true,
+      "microchip": false
+    }
+  ]
+}
